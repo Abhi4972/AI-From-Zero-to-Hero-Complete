@@ -257,18 +257,28 @@ window.ZXP = (function () {
   // Wide screens: text beside its diagram, and runs of paragraphs in two columns (the CSS only acts above 1400px).
   function wide(body) {
     const isTxt = e => e && /^(P|UL|OL)$/.test(e.tagName) && !e.className, len = a => a.reduce((n, x) => n + x.textContent.length, 0);
+    // 1. long lists become a grid of cards (bold lead-in as the card title, numbers kept for ordered lists)
+    Array.from(body.querySelectorAll("ul, ol")).forEach(list => {
+      if (list.className || list.closest("li, pre, .code, table, .zx-quiz, .q, nav, .zx-carry, .co-goals") || list.closest(".zx-stage-body, .prose") !== body) return;
+      const lis = Array.from(list.children).filter(x => x.tagName === "LI"); if (lis.length < 3 || lis.some(li => li.querySelector("ul, ol, pre, .code, table, figure"))) return;
+      const avg = len(lis) / lis.length; if (avg < 70) { if (lis.length >= 6) list.classList.add("zx-wcols"); return; }
+      list.classList.add("zx-grid"); if (list.tagName === "OL") list.classList.add("num");
+      if (lis.every(li => li.firstElementChild && li.firstElementChild === li.firstChild && li.firstElementChild.matches("strong") && li.firstElementChild.textContent.length <= 70)) list.classList.add("led");
+    });
+    // 2. a diagram sits beside its text when there is enough text to balance it
     Array.from(body.children).filter(n => n.matches && n.matches("figure.diagram")).forEach(fig => {
       let txt = [], e = fig.previousElementSibling, after = false;
       while (isTxt(e)) { txt.unshift(e); e = e.previousElementSibling; }
       if (len(txt) < 260) { txt = []; e = fig.nextElementSibling; after = true; while (isTxt(e)) { txt.push(e); e = e.nextElementSibling; } }
-      if (len(txt) < 260 || len(txt) > 1500) return;   // too little text to balance a diagram, or too much to sit beside one
+      if (len(txt) < 260 || len(txt) > 1500) return;
       const pair = el("div", "zx-pair" + (after ? " rev" : "")), t = el("div", "zx-pair-text"); fig.before(pair); txt.forEach(x => t.appendChild(x));
       if (after) { pair.appendChild(fig); pair.appendChild(t); } else { pair.appendChild(t); pair.appendChild(fig); }
     });
-    let run = [];
-    const flush = () => { const chars = run.reduce((n, x) => n + x.textContent.length, 0);
-      if (chars > 520) { const w = el("div", "zx-flow"); run[0].before(w); run.forEach(x => w.appendChild(x)); } run = []; };
-    Array.from(body.children).forEach(k => { if (/^(P|UL|OL)$/.test(k.tagName) && !k.className) run.push(k); else flush(); }); flush();
+    // 3. long runs of paragraphs read in two columns, each a comfortable line length
+    const cols = host => { let run = [];
+      const flush = () => { if (len(run) > 520) { const w = el("div", "zx-wflow"); run[0].before(w); run.forEach(x => w.appendChild(x)); } run = []; };
+      Array.from(host.children).forEach(k => { if (k.tagName === "P" && !k.className) run.push(k); else flush(); }); flush(); };
+    cols(body); Array.from(body.querySelectorAll(".co-body")).forEach(cols);
   }
   function doneStage(L, body) {
     const goals = $$(".co-goals .co-body > ul > li", L.art).map(li => li.lastElementChild ? li.lastElementChild.innerHTML : li.innerHTML);
