@@ -161,6 +161,7 @@ open(rd, "w", encoding="utf-8").write(s)
 edit(P("THIRD_PARTY_NOTICES.md"), [("lessons, figures and interview questions are adapted", "lessons and figures are adapted")], strict=False)
 
 # the team edition's name and label
+edit(P("engine", "dj.js"), [("const PG_CARD = false;", "const PG_CARD = true;")])
 edit(P("engine", "course.js"), [('<div class="ed-chip">Complete edition</div>', ''),
                                 ('document.title = "AI from Zero to Hero · Complete edition";', 'document.title = "AI from Zero to Hero";')])
 edit(P("engine", "head.html"), [("AI from Zero to Hero · Complete edition", "AI from Zero to Hero")])
