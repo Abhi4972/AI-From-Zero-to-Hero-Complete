@@ -2072,4 +2072,9 @@ html.pv:not([data-theme="light"]) figure.diagram svg g.cluster-label text, html.
   html.pv .dj-hero > .dj-start { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; grid-template-columns: minmax(0, 1fr); }
   html.pv .dj-hero > .dj-start .dj-thumb { height: auto; aspect-ratio: 16 / 8; }
 }
+/* a phone held sideways is short: let the top bar and the Back/Continue bar scroll with the page instead of covering it */
+@media (max-height: 520px) and (orientation: landscape) {
+  html.pv .topbar, html.pv .zx-bar { position: static; }
+  html.pv .zx-bar { margin-top: 14px; }
+}
 </style>
