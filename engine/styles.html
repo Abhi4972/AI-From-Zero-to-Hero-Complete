@@ -2021,7 +2021,7 @@ html.pv:not([data-theme="light"]) figure.diagram svg g.cluster-label text, html.
   html.pv { font-size: clamp(16px, calc(7px + 0.6vw), 20px); }
   html.pv body.dj .view, html.pv .zx .view { max-width: min(2200px, 100%); }
   html.pv .zx-wrap { max-width: none; }
-  html.pv body { overflow-x: clip; }   /* the stage slide-in animation must not flash a sideways scrollbar */
+  html.pv, html.pv body { overflow-x: clip; }   /* the stage slide-in animation must not flash a sideways scrollbar */
   html.pv .zx-lesson { max-width: none; width: 100%; grid-template-columns: clamp(288px, 16vw, 350px) minmax(0, 1fr); }
   /* running text keeps a readable line; the blocks around it (cards, code, tables, figures) use the full width */
   html.pv .prose p, html.pv .zx .prose p, html.pv .zx-take p, html.pv .q-text, html.pv .q-explain, html.pv .zx-notice p, html.pv .zx-rp-intro, html.pv .dj-hero .lede, html.pv .diagram figcaption { max-width: 88ch; }
