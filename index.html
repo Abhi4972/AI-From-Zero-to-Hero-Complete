@@ -2014,25 +2014,48 @@ html.pv .dash-name input { font: inherit; font-size: .92rem; padding: 6px 12px; 
 html.pv .dash-name small { color: var(--muted); font-size: .78rem; }
 html.pv .name-edit, html.pv .name-save { font: inherit; font-size: .78rem; border: 1px solid var(--line-strong); background: none; color: var(--muted); border-radius: 99px; padding: 3px 11px; cursor: pointer; }
 html.pv .name-save { color: inherit; font-weight: 700; font-size: .86rem; padding: 6px 14px; }
-/* wide screens: use the whole window */
-@media (min-width: 1400px) {
+/* wide screens: use the whole window. Three steps, by how much room the content column really has. */
+html.pv .dj-card:has(> .paths) { display: none; }
+html.pv[data-theme="dark"] figure.diagram svg g.cluster rect { fill: #2b2620 !important; stroke: #564c40 !important; }
+html.pv[data-theme="dark"] figure.diagram svg g.cluster-label span, html.pv[data-theme="dark"] figure.diagram svg g.cluster .cluster-label span { color: #efe7da !important; }
+html.pv[data-theme="dark"] figure.diagram svg g.cluster-label text, html.pv[data-theme="dark"] figure.diagram svg g.cluster text { fill: #efe7da !important; }
+@media (prefers-color-scheme: dark) {
+html.pv:not([data-theme="light"]) figure.diagram svg g.cluster rect { fill: #2b2620 !important; stroke: #564c40 !important; }
+html.pv:not([data-theme="light"]) figure.diagram svg g.cluster-label span, html.pv:not([data-theme="light"]) figure.diagram svg g.cluster .cluster-label span { color: #efe7da !important; }
+html.pv:not([data-theme="light"]) figure.diagram svg g.cluster-label text, html.pv:not([data-theme="light"]) figure.diagram svg g.cluster text { fill: #efe7da !important; }
+}
+@media (min-width: 1240px) {
   html.pv { font-size: clamp(16px, calc(7px + 0.6vw), 20px); }
   html.pv body.dj .view, html.pv .zx .view { max-width: min(2200px, 100%); }
   html.pv .zx-wrap { max-width: none; }
   html.pv .zx-lesson { max-width: none; width: 100%; grid-template-columns: clamp(288px, 16vw, 350px) minmax(0, 1fr); }
-  html.pv .prose p, html.pv .prose li, html.pv .zx .prose p, html.pv .zx .prose li, html.pv .zx-take p, html.pv .zx .prose ul.zx-rows > li, html.pv .zx .prose ol.zx-steps-list > li, html.pv .q-text, html.pv .opts, html.pv .q-explain, html.pv .zx-notice p, html.pv .zx-notice li, html.pv .zx-rp-intro { max-width: none; }
-  html.pv .zx-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); column-gap: 44px; align-items: start; }
+  html.pv .prose p, html.pv .prose li, html.pv .zx .prose p, html.pv .zx .prose li, html.pv .zx-take p, html.pv .zx .prose ul.zx-rows > li, html.pv .zx .prose ol.zx-steps-list > li, html.pv .q-text, html.pv .opts, html.pv .q-explain, html.pv .zx-notice p, html.pv .zx-notice li, html.pv .zx-rp-intro, html.pv .dj-hero .lede, html.pv .diagram figcaption { max-width: none; }
+  /* briefing cards pack like a magazine page, so an odd card never leaves an empty cell */
+  html.pv .zx-brief { display: block; columns: 2; column-gap: 14px; }
+  html.pv .zx .zx-brief .co { height: auto; break-inside: avoid; margin: 0 0 14px; }
+  /* a diagram with only a line or two of text stays a sensible size, centred */
+  html.pv .zx-stage-body > figure.diagram { max-width: 1040px; margin-left: auto; margin-right: auto; }
+}
+@media (min-width: 1560px) {
+  html.pv .zx-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); column-gap: 44px; align-items: center; margin: 1.4em 0; }
   html.pv .zx-pair > .zx-pair-text > :first-child { margin-top: 0; }
+  html.pv .zx-pair > .zx-pair-text > :last-child { margin-bottom: 0; }
   html.pv .zx-pair figure.diagram { margin: 0; }
-  html.pv .zx-flow { columns: 2; column-gap: 56px; column-rule: 1px solid var(--line); }
-  html.pv .zx-flow > * { break-inside: avoid; }
+  html.pv .zx-pair.rev { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); }
+  html.pv .zx-flow { columns: 2; column-gap: 56px; column-rule: 1px solid var(--line); orphans: 3; widows: 3; }
+  html.pv .zx-flow > li, html.pv .zx-flow li { break-inside: avoid; }
   html.pv .zx-flow > :first-child { margin-top: 0; }
-  html.pv .zx-brief > .co.wide { grid-column: auto; }
   html.pv .zx-hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); column-gap: 40px; align-items: end; }
+}
+@media (min-width: 1560px) {
+  html.pv .zx-carry { max-width: 1180px; width: 100%; }
+  html.pv .zx-carry ol { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }
+}
+@media (min-width: 1700px) {
   html.pv .dj-hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); column-gap: 40px; align-items: center; }
   html.pv .dj-hero > .home-hero, html.pv .dj-hero > .dj-btns { grid-column: 1; }
-  html.pv .dj-hero > .dj-start { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; }
-  html.pv .dj-hero .lede { max-width: none; }
+  html.pv .dj-hero > .dj-start { grid-column: 2; grid-row: 1 / span 2; margin-top: 0; grid-template-columns: minmax(0, 1fr); }
+  html.pv .dj-hero > .dj-start .dj-thumb { height: auto; aspect-ratio: 16 / 8; }
 }
 </style>
 <script>/* One site now: fold the progress each volume kept separately (vol1: ... vol5:) into the shared keys, once. */
@@ -5060,15 +5083,18 @@ window.ZXP = (function () {
   }
   // Wide screens: text beside its diagram, and runs of paragraphs in two columns (the CSS only acts above 1400px).
   function wide(body) {
+    const isTxt = e => e && /^(P|UL|OL)$/.test(e.tagName) && !e.className, len = a => a.reduce((n, x) => n + x.textContent.length, 0);
     Array.from(body.children).filter(n => n.matches && n.matches("figure.diagram")).forEach(fig => {
-      const txt = []; let e = fig.previousElementSibling;
-      while (e && /^(P|UL|OL)$/.test(e.tagName) && !e.className) { txt.unshift(e); e = e.previousElementSibling; }
-      if (!txt.length) return;
-      const pair = el("div", "zx-pair"), t = el("div", "zx-pair-text"); txt[0].before(pair); txt.forEach(x => t.appendChild(x)); pair.appendChild(t); pair.appendChild(fig);
+      let txt = [], e = fig.previousElementSibling, after = false;
+      while (isTxt(e)) { txt.unshift(e); e = e.previousElementSibling; }
+      if (len(txt) < 260) { txt = []; e = fig.nextElementSibling; after = true; while (isTxt(e)) { txt.push(e); e = e.nextElementSibling; } }
+      if (len(txt) < 260 || len(txt) > 1500) return;   // too little text to balance a diagram, or too much to sit beside one
+      const pair = el("div", "zx-pair" + (after ? " rev" : "")), t = el("div", "zx-pair-text"); fig.before(pair); txt.forEach(x => t.appendChild(x));
+      if (after) { pair.appendChild(fig); pair.appendChild(t); } else { pair.appendChild(t); pair.appendChild(fig); }
     });
     let run = [];
     const flush = () => { const chars = run.reduce((n, x) => n + x.textContent.length, 0);
-      if (run.length >= 2 && chars > 500) { const w = el("div", "zx-flow"); run[0].before(w); run.forEach(x => w.appendChild(x)); } run = []; };
+      if (chars > 520) { const w = el("div", "zx-flow"); run[0].before(w); run.forEach(x => w.appendChild(x)); } run = []; };
     Array.from(body.children).forEach(k => { if (/^(P|UL|OL)$/.test(k.tagName) && !k.className) run.push(k); else flush(); }); flush();
   }
   function doneStage(L, body) {

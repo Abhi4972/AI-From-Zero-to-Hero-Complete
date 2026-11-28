@@ -256,15 +256,18 @@ window.ZXP = (function () {
   }
   // Wide screens: text beside its diagram, and runs of paragraphs in two columns (the CSS only acts above 1400px).
   function wide(body) {
+    const isTxt = e => e && /^(P|UL|OL)$/.test(e.tagName) && !e.className, len = a => a.reduce((n, x) => n + x.textContent.length, 0);
     Array.from(body.children).filter(n => n.matches && n.matches("figure.diagram")).forEach(fig => {
-      const txt = []; let e = fig.previousElementSibling;
-      while (e && /^(P|UL|OL)$/.test(e.tagName) && !e.className) { txt.unshift(e); e = e.previousElementSibling; }
-      if (!txt.length) return;
-      const pair = el("div", "zx-pair"), t = el("div", "zx-pair-text"); txt[0].before(pair); txt.forEach(x => t.appendChild(x)); pair.appendChild(t); pair.appendChild(fig);
+      let txt = [], e = fig.previousElementSibling, after = false;
+      while (isTxt(e)) { txt.unshift(e); e = e.previousElementSibling; }
+      if (len(txt) < 260) { txt = []; e = fig.nextElementSibling; after = true; while (isTxt(e)) { txt.push(e); e = e.nextElementSibling; } }
+      if (len(txt) < 260 || len(txt) > 1500) return;   // too little text to balance a diagram, or too much to sit beside one
+      const pair = el("div", "zx-pair" + (after ? " rev" : "")), t = el("div", "zx-pair-text"); fig.before(pair); txt.forEach(x => t.appendChild(x));
+      if (after) { pair.appendChild(fig); pair.appendChild(t); } else { pair.appendChild(t); pair.appendChild(fig); }
     });
     let run = [];
     const flush = () => { const chars = run.reduce((n, x) => n + x.textContent.length, 0);
-      if (run.length >= 2 && chars > 500) { const w = el("div", "zx-flow"); run[0].before(w); run.forEach(x => w.appendChild(x)); } run = []; };
+      if (chars > 520) { const w = el("div", "zx-flow"); run[0].before(w); run.forEach(x => w.appendChild(x)); } run = []; };
     Array.from(body.children).forEach(k => { if (/^(P|UL|OL)$/.test(k.tagName) && !k.className) run.push(k); else flush(); }); flush();
   }
   function doneStage(L, body) {
