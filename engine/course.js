@@ -22,10 +22,10 @@
   };
 
   /* ---------- progress state: saved on this device, and to the viewer's account when allowed ---------- */
-  // Layout preview (wide screens + learner name): on only for visitors who opened the site with ?preview=on; ?preview=off turns it off.
-  let PV = false;
-  try { const q = /[?&]preview=(\w+)/.exec(location.search); if (q) { if (q[1] === "off") localStorage.removeItem("zth-preview"); else localStorage.setItem("zth-preview", "1"); }
-    PV = localStorage.getItem("zth-preview") === "1"; } catch (e) { PV = /[?&]preview=on/.test(location.search); }
+  // Adaptive layout (wide screens, card grids, learner name). On for everyone; ?preview=off switches a browser back to the old layout, ?preview=on returns.
+  let PV = true;
+  try { const q = /[?&]preview=(\w+)/.exec(location.search); if (q) { if (q[1] === "off") localStorage.setItem("zth-preview", "off"); else localStorage.removeItem("zth-preview"); }
+    PV = localStorage.getItem("zth-preview") !== "off"; } catch (e) { PV = !/[?&]preview=off/.test(location.search); }
   if (PV) document.documentElement.classList.add("pv");
   let S = { d: {}, q: {}, tasks: {}, last: "", path: "all", t: 0 };
   function loadLocal() {
