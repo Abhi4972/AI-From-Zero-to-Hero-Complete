@@ -35,7 +35,8 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "E"
       ]
      },
      {
@@ -105,7 +106,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -115,7 +117,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -125,7 +128,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -135,7 +139,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -145,7 +150,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -155,7 +161,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -165,7 +172,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -175,7 +183,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -360,7 +369,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -390,7 +400,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -410,7 +421,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -738,7 +750,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B",
+       "E"
       ]
      },
      {
@@ -758,7 +772,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -778,7 +793,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -828,7 +844,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -838,7 +855,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -848,7 +866,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -998,7 +1017,8 @@
       "min": 110,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1008,7 +1028,8 @@
       "min": 110,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1018,7 +1039,8 @@
       "min": 100,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1028,7 +1050,8 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1038,7 +1061,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1048,7 +1072,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1058,7 +1083,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1068,7 +1094,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1078,7 +1105,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1088,7 +1116,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1098,7 +1127,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1108,7 +1138,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1118,7 +1149,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1128,7 +1160,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1138,7 +1171,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1148,7 +1182,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G"
       ]
      },
      {
@@ -1158,7 +1193,9 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "G",
+       "H"
       ]
      },
      {
@@ -1231,7 +1268,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "E"
       ]
      },
      {
@@ -1261,7 +1299,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -1281,7 +1320,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -1341,7 +1381,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -1351,7 +1392,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -1411,7 +1453,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -1421,7 +1464,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -1431,7 +1475,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "B"
       ]
      },
      {
@@ -2062,7 +2107,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "E"
       ]
      },
      {
@@ -2874,7 +2920,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2884,7 +2931,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2894,7 +2942,9 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "E"
       ]
      },
      {
@@ -2904,7 +2954,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2914,7 +2965,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2924,7 +2976,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2934,7 +2987,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2944,7 +2998,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2954,7 +3009,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2964,7 +3020,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2974,7 +3031,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2984,7 +3042,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -2994,7 +3053,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3004,7 +3064,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3014,7 +3075,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3024,7 +3086,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3034,7 +3097,8 @@
       "min": 105,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3044,7 +3108,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3054,7 +3119,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3064,7 +3130,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3074,7 +3141,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3084,7 +3152,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3094,7 +3163,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3104,7 +3174,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3114,7 +3185,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3124,7 +3196,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -3135,7 +3208,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -3146,7 +3220,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -3157,7 +3232,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -3168,7 +3244,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -3179,7 +3256,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -3190,7 +3268,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -3201,7 +3280,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -3212,7 +3292,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -3223,7 +3304,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -3234,7 +3316,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      }
@@ -3702,7 +3785,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3712,7 +3796,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3722,7 +3807,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "E"
       ]
      },
      {
@@ -3732,7 +3819,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3742,7 +3830,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3752,7 +3841,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "E"
       ]
      },
      {
@@ -3762,7 +3853,8 @@
       "min": 20,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3772,7 +3864,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3782,7 +3875,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3792,7 +3886,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3802,7 +3897,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3812,7 +3908,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3822,7 +3919,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3832,7 +3930,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3842,7 +3941,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3852,7 +3952,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3862,7 +3963,8 @@
       "min": 35,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3872,7 +3974,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3882,7 +3985,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3892,7 +3996,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3902,7 +4007,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3912,7 +4018,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3922,7 +4029,8 @@
       "min": 20,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3932,7 +4040,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3942,7 +4051,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3952,7 +4062,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3962,7 +4073,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3972,7 +4084,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3982,7 +4095,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -3992,7 +4106,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4002,7 +4117,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4012,7 +4128,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4022,7 +4139,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4032,7 +4150,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4042,7 +4161,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "E"
       ]
      },
      {
@@ -4052,7 +4173,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4062,7 +4184,9 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "E"
       ]
      },
      {
@@ -4072,7 +4196,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4083,7 +4208,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4094,7 +4220,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4105,7 +4232,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4116,7 +4244,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4127,7 +4256,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4138,7 +4268,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4149,7 +4280,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4160,7 +4292,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4171,7 +4304,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4182,7 +4316,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4193,7 +4328,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4204,7 +4340,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      }
@@ -4228,7 +4365,10 @@
       "min": 15,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4238,7 +4378,10 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4248,7 +4391,10 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4258,7 +4404,10 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4268,7 +4417,10 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4278,7 +4430,10 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4288,7 +4443,10 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4298,7 +4456,10 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4308,7 +4469,10 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4318,7 +4482,10 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4328,7 +4495,10 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "F"
       ]
      },
      {
@@ -4338,7 +4508,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4348,7 +4519,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4358,7 +4530,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4368,7 +4541,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4378,7 +4552,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4388,7 +4563,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "H"
       ]
      },
      {
@@ -4398,7 +4575,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4408,7 +4586,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4418,7 +4597,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4428,7 +4608,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "H"
       ]
      },
      {
@@ -4438,7 +4620,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4448,7 +4631,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4458,7 +4642,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4468,7 +4653,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "F"
       ]
      },
      {
@@ -4478,7 +4665,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4488,7 +4676,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4498,7 +4687,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4508,7 +4698,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4519,7 +4710,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4530,7 +4722,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4541,7 +4734,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4552,7 +4746,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4563,7 +4758,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4574,7 +4770,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4585,7 +4782,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4596,7 +4794,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4607,7 +4806,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4618,7 +4818,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4629,7 +4830,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4640,7 +4842,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4651,7 +4854,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4662,7 +4866,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4673,7 +4878,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4684,7 +4890,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4695,7 +4902,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      }
@@ -4714,7 +4922,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4724,7 +4933,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4734,7 +4944,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4744,7 +4955,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4754,7 +4966,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4764,7 +4977,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4774,7 +4988,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4784,7 +4999,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4794,7 +5010,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4804,7 +5021,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4814,7 +5032,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4824,7 +5043,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4834,7 +5054,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4844,7 +5065,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4854,7 +5076,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4864,7 +5087,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4874,7 +5098,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4884,7 +5109,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4894,7 +5120,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4904,7 +5131,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4914,7 +5142,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4924,7 +5153,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4934,7 +5164,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4944,7 +5175,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4954,7 +5186,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -4964,7 +5197,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4975,7 +5209,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4986,7 +5221,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -4997,7 +5233,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -5008,7 +5245,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -5019,7 +5257,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -5030,7 +5269,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -5041,7 +5281,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -5052,7 +5293,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -5063,7 +5305,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -5074,7 +5317,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -5085,7 +5329,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      }
@@ -5104,7 +5349,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5114,7 +5361,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5124,7 +5373,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5134,7 +5385,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5144,7 +5397,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5154,7 +5409,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5164,7 +5421,9 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5174,7 +5433,9 @@
       "min": 85,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5184,7 +5445,9 @@
       "min": 85,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5194,7 +5457,9 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5204,7 +5469,9 @@
       "min": 35,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5214,7 +5481,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5224,7 +5493,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5234,7 +5505,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5244,7 +5517,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5254,7 +5529,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5264,7 +5541,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5274,7 +5553,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5284,7 +5565,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5294,7 +5577,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5304,7 +5589,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5314,7 +5601,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5324,7 +5613,9 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5334,7 +5625,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5344,7 +5637,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5354,7 +5649,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5364,7 +5661,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5374,7 +5673,9 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5384,7 +5685,9 @@
       "min": 105,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5394,7 +5697,9 @@
       "min": 105,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5404,7 +5709,9 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5414,7 +5721,9 @@
       "min": 150,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5424,7 +5733,9 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5434,7 +5745,9 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5444,7 +5757,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5454,7 +5769,9 @@
       "min": 100,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5464,7 +5781,9 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5474,7 +5793,9 @@
       "min": 150,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5484,7 +5805,9 @@
       "min": 150,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5494,7 +5817,9 @@
       "min": 105,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5504,7 +5829,9 @@
       "min": 110,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5514,7 +5841,9 @@
       "min": 150,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5524,7 +5853,9 @@
       "min": 140,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5534,7 +5865,9 @@
       "min": 150,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5544,7 +5877,9 @@
       "min": 160,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5554,7 +5889,9 @@
       "min": 140,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5564,7 +5901,9 @@
       "min": 130,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5574,7 +5913,9 @@
       "min": 150,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5584,7 +5925,9 @@
       "min": 150,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5594,7 +5937,9 @@
       "min": 140,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5604,7 +5949,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5614,7 +5961,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5625,7 +5974,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5636,7 +5987,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5647,7 +6000,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5658,7 +6013,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5669,7 +6026,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5680,7 +6039,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5691,7 +6052,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5702,7 +6065,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5713,7 +6078,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5724,7 +6091,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      },
@@ -5735,7 +6104,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ],
       "group": "Cheat sheets"
      }
@@ -5759,7 +6130,10 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "E"
       ]
      },
      {
@@ -5769,7 +6143,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5779,7 +6155,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5789,7 +6167,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5799,7 +6179,9 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5809,7 +6191,9 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5819,7 +6203,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5829,7 +6215,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5839,7 +6227,9 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5849,7 +6239,9 @@
       "min": 35,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5859,7 +6251,9 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5869,7 +6263,9 @@
       "min": 110,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5879,7 +6275,9 @@
       "min": 125,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5889,7 +6287,9 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5899,7 +6299,9 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -5909,7 +6311,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -5919,7 +6322,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -5929,7 +6333,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -5939,7 +6344,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -5949,7 +6355,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -5959,7 +6366,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -5969,7 +6377,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -5979,7 +6388,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -5989,7 +6399,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -5999,7 +6410,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6009,7 +6422,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6019,7 +6434,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6029,7 +6446,9 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6039,7 +6458,9 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6049,7 +6470,9 @@
       "min": 80,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6059,7 +6482,9 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6069,7 +6494,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6079,7 +6506,9 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6089,7 +6518,9 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6099,7 +6530,9 @@
       "min": 100,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6109,7 +6542,9 @@
       "min": 100,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6119,7 +6554,9 @@
       "min": 20,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6129,7 +6566,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6139,7 +6577,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6149,7 +6588,8 @@
       "min": 35,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6159,7 +6599,8 @@
       "min": 95,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6169,7 +6610,8 @@
       "min": 105,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6179,7 +6621,8 @@
       "min": 140,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6189,7 +6632,8 @@
       "min": 85,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6199,7 +6643,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6209,7 +6654,8 @@
       "min": 10,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6219,7 +6665,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6229,7 +6676,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6239,7 +6687,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6249,7 +6698,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6259,7 +6709,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6269,7 +6721,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6279,7 +6733,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6289,7 +6745,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6299,7 +6757,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6309,7 +6769,9 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6319,7 +6781,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6329,7 +6793,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6339,7 +6805,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6349,7 +6817,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6359,7 +6829,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6369,7 +6841,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6379,7 +6853,9 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6389,7 +6865,9 @@
       "min": 80,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6399,7 +6877,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6409,7 +6889,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6419,7 +6901,10 @@
       "min": 95,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "E"
       ]
      },
      {
@@ -6429,7 +6914,9 @@
       "min": 105,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6439,7 +6926,9 @@
       "min": 110,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6449,7 +6938,9 @@
       "min": 115,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6459,7 +6950,9 @@
       "min": 85,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6469,7 +6962,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6479,7 +6974,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6489,7 +6986,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6499,7 +6998,9 @@
       "min": 20,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6509,7 +7010,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6519,7 +7022,9 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6529,7 +7034,9 @@
       "min": 20,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6539,7 +7046,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6549,7 +7058,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6559,7 +7070,9 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6569,7 +7082,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6579,7 +7093,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6589,7 +7104,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6599,7 +7115,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6609,7 +7126,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6619,7 +7137,8 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6629,7 +7148,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6639,7 +7159,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6649,7 +7170,8 @@
       "min": 85,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6659,7 +7181,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6669,7 +7192,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6679,7 +7203,8 @@
       "min": 20,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6689,7 +7214,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6699,7 +7225,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6709,7 +7236,8 @@
       "min": 20,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6719,7 +7247,8 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6729,7 +7258,8 @@
       "min": 10,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6739,7 +7269,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6749,7 +7280,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6759,7 +7291,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6769,7 +7302,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6779,7 +7313,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6789,7 +7324,8 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6799,7 +7335,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6809,7 +7346,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6819,7 +7357,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6829,7 +7368,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6839,7 +7379,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6849,7 +7390,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6859,7 +7401,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -6869,7 +7412,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6879,7 +7424,9 @@
       "min": 85,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6889,7 +7436,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6899,7 +7448,9 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6909,7 +7460,10 @@
       "min": 80,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D",
+       "E"
       ]
      },
      {
@@ -6919,7 +7473,9 @@
       "min": 115,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6929,7 +7485,9 @@
       "min": 115,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6939,7 +7497,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6949,7 +7509,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6959,7 +7521,9 @@
       "min": 105,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6969,7 +7533,9 @@
       "min": 175,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6979,7 +7545,9 @@
       "min": 95,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6989,7 +7557,9 @@
       "min": 105,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -6999,7 +7569,9 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -7009,7 +7581,9 @@
       "min": 85,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -7019,7 +7593,9 @@
       "min": 35,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "D"
       ]
      },
      {
@@ -7029,7 +7605,8 @@
       "min": 100,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7039,7 +7616,8 @@
       "min": 100,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7049,7 +7627,8 @@
       "min": 95,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7059,7 +7638,8 @@
       "min": 95,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7069,7 +7649,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7079,7 +7660,8 @@
       "min": 115,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7089,7 +7671,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7099,7 +7682,8 @@
       "min": 15,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7109,7 +7693,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7119,7 +7704,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7129,7 +7715,8 @@
       "min": 35,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7139,7 +7726,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7149,7 +7737,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7159,7 +7748,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7169,7 +7759,8 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7179,7 +7770,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7189,7 +7781,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7199,7 +7792,8 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7209,7 +7803,8 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7219,7 +7814,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7229,7 +7825,8 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7239,7 +7836,8 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7249,7 +7847,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7259,7 +7858,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7269,7 +7869,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7279,7 +7880,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7289,7 +7891,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7299,7 +7902,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7309,7 +7913,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7319,7 +7924,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7329,7 +7935,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7339,7 +7946,8 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7349,7 +7957,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7359,7 +7968,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7369,7 +7979,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7379,7 +7990,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7389,7 +8001,8 @@
       "min": 240,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7399,7 +8012,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7409,7 +8023,8 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7419,7 +8034,8 @@
       "min": 10,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7429,7 +8045,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7440,7 +8057,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7451,7 +8069,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7462,7 +8081,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7473,7 +8093,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7484,7 +8105,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7495,7 +8117,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7506,7 +8129,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7517,7 +8141,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7528,7 +8153,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7539,7 +8165,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7550,7 +8177,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7561,7 +8189,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7572,7 +8201,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7583,7 +8213,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7594,7 +8225,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7605,7 +8237,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7616,7 +8249,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7627,7 +8261,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7638,7 +8273,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7649,7 +8285,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7660,7 +8297,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -7671,7 +8309,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      }
@@ -7690,7 +8329,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7700,7 +8340,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7710,7 +8351,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7720,7 +8362,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7730,7 +8373,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7740,7 +8384,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7750,7 +8395,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7760,7 +8406,8 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7770,7 +8417,8 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7780,7 +8428,8 @@
       "min": 80,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7790,7 +8439,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7800,7 +8450,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7810,7 +8461,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7820,7 +8472,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7830,7 +8483,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7840,7 +8494,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7850,7 +8505,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7860,7 +8516,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7870,7 +8527,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7880,7 +8538,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7890,7 +8549,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7900,7 +8560,8 @@
       "min": 80,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7910,7 +8571,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7920,7 +8582,8 @@
       "min": 115,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7930,7 +8593,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7940,7 +8604,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "E"
       ]
      },
      {
@@ -7950,7 +8616,8 @@
       "min": 20,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7960,7 +8627,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7970,7 +8638,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7980,7 +8649,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -7990,7 +8660,8 @@
       "min": 85,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8000,7 +8671,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8011,7 +8683,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8022,7 +8695,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8033,7 +8707,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8044,7 +8719,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8055,7 +8731,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8066,7 +8743,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      }
@@ -8085,7 +8763,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8095,7 +8774,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8105,7 +8785,8 @@
       "min": 120,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8115,7 +8796,8 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8125,7 +8807,8 @@
       "min": 35,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8135,7 +8818,8 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8145,7 +8829,8 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8155,7 +8840,8 @@
       "min": 10,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8165,7 +8851,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8175,7 +8862,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8185,7 +8873,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8195,7 +8884,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8205,7 +8895,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8215,7 +8906,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8225,7 +8917,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8235,7 +8928,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8245,7 +8939,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8255,7 +8950,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8265,7 +8961,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8275,7 +8972,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8285,7 +8983,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8295,7 +8994,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8305,7 +9005,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8315,7 +9016,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8325,7 +9027,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8335,7 +9038,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8345,7 +9049,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8355,7 +9060,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8365,7 +9071,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8375,7 +9082,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8385,7 +9093,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8396,7 +9105,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8407,7 +9117,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8418,7 +9129,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8429,7 +9141,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -8440,7 +9153,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      }
@@ -8464,7 +9178,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8474,7 +9190,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8484,7 +9202,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8494,7 +9214,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8504,7 +9226,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8514,7 +9238,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8524,7 +9250,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8534,7 +9262,9 @@
       "min": 80,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8544,7 +9274,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8554,7 +9286,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8564,7 +9298,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8574,7 +9310,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8584,7 +9322,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8594,7 +9334,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8604,7 +9346,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8614,7 +9358,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8624,7 +9370,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8634,7 +9382,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8644,7 +9394,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8654,7 +9406,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8664,7 +9418,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8674,7 +9430,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8684,7 +9442,9 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8694,7 +9454,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8704,7 +9466,9 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8714,7 +9478,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8724,7 +9490,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8734,7 +9502,9 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8744,7 +9514,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8754,7 +9526,9 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8764,7 +9538,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8774,7 +9550,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8784,7 +9562,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8794,7 +9574,9 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8804,7 +9586,9 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8814,7 +9598,9 @@
       "min": 180,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ]
      },
      {
@@ -8824,7 +9610,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ],
       "group": "Cheat sheets"
      },
@@ -8835,7 +9623,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ],
       "group": "Cheat sheets"
      },
@@ -8846,7 +9636,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ],
       "group": "Cheat sheets"
      },
@@ -8857,7 +9649,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ],
       "group": "Cheat sheets"
      },
@@ -8868,7 +9662,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ],
       "group": "Cheat sheets"
      },
@@ -8879,7 +9675,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ],
       "group": "Cheat sheets"
      },
@@ -8890,7 +9688,9 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C",
+       "G"
       ],
       "group": "Cheat sheets"
      }
@@ -8909,7 +9709,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8919,7 +9720,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8929,7 +9731,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8939,7 +9742,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8949,7 +9753,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8959,7 +9764,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8969,7 +9775,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8979,7 +9786,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8989,7 +9797,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -8999,7 +9808,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9009,7 +9819,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9019,7 +9830,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9029,7 +9841,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9039,7 +9852,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9049,7 +9863,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9059,7 +9874,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9069,7 +9885,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9079,7 +9896,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9089,7 +9907,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9099,7 +9918,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9109,7 +9929,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9119,7 +9940,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9129,7 +9951,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9139,7 +9962,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9149,7 +9973,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9159,7 +9984,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9169,7 +9995,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9179,7 +10006,8 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9189,7 +10017,8 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9199,7 +10028,8 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9209,7 +10039,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -9220,7 +10051,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -9231,7 +10063,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -9242,7 +10075,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      }
@@ -9261,7 +10095,8 @@
       "min": 35,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9271,7 +10106,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9281,7 +10117,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9291,7 +10128,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9301,7 +10139,8 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9311,7 +10150,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9321,7 +10161,8 @@
       "min": 35,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9331,7 +10172,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9341,7 +10183,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9351,7 +10194,8 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9361,7 +10205,8 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9371,7 +10216,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9381,7 +10227,8 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9391,7 +10238,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9401,7 +10249,8 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9411,7 +10260,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9421,7 +10271,8 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9431,7 +10282,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9441,7 +10293,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9451,7 +10304,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9461,7 +10315,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9471,7 +10326,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9481,7 +10337,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9491,7 +10348,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9501,7 +10359,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9511,7 +10370,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9521,7 +10381,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9531,7 +10392,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9541,7 +10403,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9551,7 +10414,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9561,7 +10425,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9571,7 +10436,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9581,7 +10447,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9591,7 +10458,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9601,7 +10469,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9611,7 +10480,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9621,7 +10491,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9631,7 +10502,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9641,7 +10513,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9651,7 +10524,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9661,7 +10535,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9671,7 +10546,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9681,7 +10557,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9691,7 +10568,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9701,7 +10579,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9711,7 +10590,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9721,7 +10601,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9731,7 +10612,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9741,7 +10623,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9751,7 +10634,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9761,7 +10645,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9771,7 +10656,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9781,7 +10667,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9791,7 +10678,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9801,7 +10689,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9811,7 +10700,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9821,7 +10711,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9831,7 +10722,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9841,7 +10733,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9851,7 +10744,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9861,7 +10755,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9871,7 +10766,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9881,7 +10777,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9891,7 +10788,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9901,7 +10799,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9911,7 +10810,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9921,7 +10821,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9931,7 +10832,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9941,7 +10843,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9951,7 +10854,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9961,7 +10865,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9971,7 +10876,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9981,7 +10887,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -9991,7 +10898,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10001,7 +10909,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10011,7 +10920,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10021,7 +10931,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10031,7 +10942,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10041,7 +10953,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10051,7 +10964,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10061,7 +10975,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10071,7 +10986,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10081,7 +10997,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10091,7 +11008,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10101,7 +11019,8 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "A",
+       "C"
       ]
      },
      {
@@ -10111,7 +11030,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -10122,7 +11042,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -10133,7 +11054,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -10144,7 +11066,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -10155,7 +11078,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      },
@@ -10166,7 +11090,8 @@
       "min": 5,
       "depth": "Cheat sheet",
       "paths": [
-       "A"
+       "A",
+       "C"
       ],
       "group": "Cheat sheets"
      }
@@ -11794,7 +12719,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Regression"
      },
@@ -11805,7 +12730,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Regression"
      },
@@ -11816,7 +12741,7 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Regression"
      },
@@ -11827,7 +12752,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Classification"
      },
@@ -11838,7 +12763,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Deploying a model"
      },
@@ -11849,7 +12774,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Classification"
      },
@@ -11860,7 +12785,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Classification"
      },
@@ -11871,7 +12796,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Deploying a model"
      },
@@ -11882,7 +12807,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Clustering"
      },
@@ -11893,7 +12818,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Clustering"
      },
@@ -11904,7 +12829,7 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Natural language processing"
      },
@@ -11915,7 +12840,7 @@
       "min": 30,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Natural language processing"
      },
@@ -11926,7 +12851,7 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Natural language processing"
      },
@@ -11937,7 +12862,7 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Time-series forecasting"
      },
@@ -11948,7 +12873,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Time-series forecasting"
      },
@@ -11959,7 +12884,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Reinforcement learning"
      },
@@ -11970,7 +12895,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Reinforcement learning"
      }
@@ -11989,7 +12914,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Neural networks"
      },
@@ -12000,7 +12925,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tokenizers"
      },
@@ -12011,7 +12936,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Language models"
      },
@@ -12022,7 +12947,7 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLMs from scratch"
      },
@@ -12033,7 +12958,7 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLMs from scratch"
      },
@@ -12044,7 +12969,7 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLMs from scratch"
      },
@@ -12055,7 +12980,7 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLMs from scratch"
      }
@@ -12074,7 +12999,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12085,7 +13010,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12096,7 +13021,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12107,7 +13032,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12118,7 +13043,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12129,7 +13054,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12140,7 +13065,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12151,7 +13076,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12162,7 +13087,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12173,7 +13098,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12184,7 +13109,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12195,7 +13120,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12206,7 +13131,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12217,7 +13142,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12228,7 +13153,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12239,7 +13164,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12250,7 +13175,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12261,7 +13186,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12272,7 +13197,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12283,7 +13208,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12294,7 +13219,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12305,7 +13230,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12316,7 +13241,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12327,7 +13252,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12338,7 +13263,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12349,7 +13274,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12360,7 +13285,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12371,7 +13296,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12382,7 +13307,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12393,7 +13318,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12404,7 +13329,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12415,7 +13340,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12426,7 +13351,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12437,7 +13362,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12448,7 +13373,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12459,7 +13384,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12470,7 +13395,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12481,7 +13406,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12492,7 +13417,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12503,7 +13428,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12514,7 +13439,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12525,7 +13450,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12536,7 +13461,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12547,7 +13472,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12558,7 +13483,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12569,7 +13494,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12580,7 +13505,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12591,7 +13516,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12602,7 +13527,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12613,7 +13538,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12624,7 +13549,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12635,7 +13560,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12646,7 +13571,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12657,7 +13582,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12668,7 +13593,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12679,7 +13604,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12690,7 +13615,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12701,7 +13626,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12712,7 +13637,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12723,7 +13648,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12734,7 +13659,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      },
@@ -12745,7 +13670,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "RAG and search"
      }
@@ -12764,7 +13689,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Evaluation and observability"
      },
@@ -12775,7 +13700,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Fine-tuning and model training"
      },
@@ -12786,7 +13711,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Fine-tuning and model training"
      },
@@ -12797,7 +13722,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Fine-tuning and model training"
      },
@@ -12808,7 +13733,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Fine-tuning and model training"
      },
@@ -12819,7 +13744,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Fine-tuning and model training"
      },
@@ -12830,7 +13755,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Fine-tuning and model training"
      },
@@ -12841,7 +13766,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12852,7 +13777,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12863,7 +13788,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12874,7 +13799,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12885,7 +13810,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12896,7 +13821,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12907,7 +13832,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12918,7 +13843,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12929,7 +13854,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12940,7 +13865,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12951,7 +13876,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12962,7 +13887,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "LLM applications"
      },
@@ -12973,7 +13898,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -12984,7 +13909,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -12995,7 +13920,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13006,7 +13931,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13017,7 +13942,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13028,7 +13953,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13039,7 +13964,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13050,7 +13975,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13061,7 +13986,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13072,7 +13997,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13083,7 +14008,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13094,7 +14019,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13105,7 +14030,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      },
@@ -13116,7 +14041,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multimodal and vision"
      }
@@ -13135,7 +14060,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13146,7 +14071,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13157,7 +14082,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13168,7 +14093,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13179,7 +14104,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13190,7 +14115,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13201,7 +14126,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13212,7 +14137,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13223,7 +14148,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13234,7 +14159,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13245,7 +14170,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13256,7 +14181,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13267,7 +14192,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13278,7 +14203,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13289,7 +14214,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13300,7 +14225,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13311,7 +14236,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13322,7 +14247,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13333,7 +14258,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13344,7 +14269,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13355,7 +14280,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13366,7 +14291,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13377,7 +14302,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13388,7 +14313,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13399,7 +14324,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13410,7 +14335,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13421,7 +14346,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13432,7 +14357,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13443,7 +14368,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13454,7 +14379,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13465,7 +14390,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13476,7 +14401,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13487,7 +14412,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13498,7 +14423,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13509,7 +14434,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13520,7 +14445,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13531,7 +14456,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13542,7 +14467,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13553,7 +14478,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13564,7 +14489,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13575,7 +14500,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13586,7 +14511,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13597,7 +14522,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13608,7 +14533,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13619,7 +14544,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agents with tools"
      },
@@ -13630,7 +14555,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Game and simulation agents"
      },
@@ -13641,7 +14566,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Game and simulation agents"
      },
@@ -13652,7 +14577,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13663,7 +14588,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13674,7 +14599,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13685,7 +14610,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13696,7 +14621,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13707,7 +14632,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13718,7 +14643,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13729,7 +14654,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13740,7 +14665,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13751,7 +14676,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13762,7 +14687,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13773,7 +14698,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13784,7 +14709,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13795,7 +14720,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13806,7 +14731,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13817,7 +14742,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13828,7 +14753,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      },
@@ -13839,7 +14764,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Voice agents"
      }
@@ -13858,7 +14783,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13869,7 +14794,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13880,7 +14805,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13891,7 +14816,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13902,7 +14827,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13913,7 +14838,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13924,7 +14849,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13935,7 +14860,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13946,7 +14871,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13957,7 +14882,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13968,7 +14893,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13979,7 +14904,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -13990,7 +14915,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14001,7 +14926,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14012,7 +14937,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14023,7 +14948,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14034,7 +14959,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14045,7 +14970,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14056,7 +14981,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14067,7 +14992,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14078,7 +15003,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14089,7 +15014,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14100,7 +15025,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14111,7 +15036,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14122,7 +15047,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14133,7 +15058,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14144,7 +15069,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14155,7 +15080,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14166,7 +15091,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14177,7 +15102,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14188,7 +15113,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "MCP servers and clients"
      },
@@ -14199,7 +15124,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14210,7 +15135,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14221,7 +15146,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14232,7 +15157,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14243,7 +15168,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14254,7 +15179,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14265,7 +15190,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14276,7 +15201,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14287,7 +15212,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14298,7 +15223,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14309,7 +15234,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14320,7 +15245,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14331,7 +15256,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14342,7 +15267,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14353,7 +15278,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14364,7 +15289,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14375,7 +15300,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14386,7 +15311,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14397,7 +15322,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14408,7 +15333,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14419,7 +15344,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14430,7 +15355,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14441,7 +15366,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14452,7 +15377,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14463,7 +15388,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14474,7 +15399,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14485,7 +15410,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14496,7 +15421,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14507,7 +15432,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14518,7 +15443,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14529,7 +15454,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14540,7 +15465,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14551,7 +15476,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14562,7 +15487,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14573,7 +15498,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14584,7 +15509,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14595,7 +15520,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14606,7 +15531,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14617,7 +15542,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14628,7 +15553,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14639,7 +15564,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14650,7 +15575,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14661,7 +15586,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14672,7 +15597,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14683,7 +15608,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      },
@@ -14694,7 +15619,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Multi-agent teams"
      }
@@ -14713,7 +15638,7 @@
       "min": 52,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agent Skills"
      },
@@ -14724,7 +15649,7 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agent Skills"
      },
@@ -14735,7 +15660,7 @@
       "min": 37,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agent Skills"
      },
@@ -14746,7 +15671,7 @@
       "min": 37,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agent patterns"
      },
@@ -14757,7 +15682,7 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agent patterns"
      },
@@ -14768,7 +15693,7 @@
       "min": 20,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agent patterns"
      },
@@ -14779,7 +15704,7 @@
       "min": 34,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agent patterns"
      },
@@ -14790,7 +15715,7 @@
       "min": 20,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Agent patterns"
      },
@@ -14801,7 +15726,7 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Capabilities"
      },
@@ -14812,7 +15737,7 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Capabilities"
      },
@@ -14823,7 +15748,7 @@
       "min": 52,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Capabilities"
      },
@@ -14834,7 +15759,7 @@
       "min": 52,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Capabilities"
      },
@@ -14845,7 +15770,7 @@
       "min": 67,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Capabilities"
      },
@@ -14856,7 +15781,7 @@
       "min": 58,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Capabilities"
      },
@@ -14867,7 +15792,7 @@
       "min": 52,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Capabilities"
      },
@@ -14878,7 +15803,7 @@
       "min": 28,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Extended thinking"
      },
@@ -14889,7 +15814,7 @@
       "min": 22,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Extended thinking"
      },
@@ -14900,7 +15825,7 @@
       "min": 88,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -14911,7 +15836,7 @@
       "min": 49,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -14922,7 +15847,7 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -14933,7 +15858,7 @@
       "min": 64,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -14944,7 +15869,7 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -14955,7 +15880,7 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -14966,7 +15891,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -14977,7 +15902,7 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -14988,7 +15913,7 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -14999,7 +15924,7 @@
       "min": 64,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -15010,7 +15935,7 @@
       "min": 22,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -15021,7 +15946,7 @@
       "min": 22,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Integrations with other tools"
      },
@@ -15032,7 +15957,7 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Observability and cost"
      },
@@ -15043,7 +15968,7 @@
       "min": 90,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Observability and cost"
      },
@@ -15054,7 +15979,7 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Observability and cost"
      },
@@ -15065,7 +15990,7 @@
       "min": 28,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Observability and cost"
      },
@@ -15076,7 +16001,7 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15087,7 +16012,7 @@
       "min": 28,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15098,7 +16023,7 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15109,7 +16034,7 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15120,7 +16045,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15131,7 +16056,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15142,7 +16067,7 @@
       "min": 37,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15153,7 +16078,7 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15164,7 +16089,7 @@
       "min": 52,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15175,7 +16100,7 @@
       "min": 34,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15186,7 +16111,7 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15197,7 +16122,7 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15208,7 +16133,7 @@
       "min": 34,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15219,7 +16144,7 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15230,7 +16155,7 @@
       "min": 46,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15241,7 +16166,7 @@
       "min": 22,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15252,7 +16177,7 @@
       "min": 43,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15263,7 +16188,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15274,7 +16199,7 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Prompting, evals and production"
      },
@@ -15285,7 +16210,7 @@
       "min": 37,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15296,7 +16221,7 @@
       "min": 28,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15307,7 +16232,7 @@
       "min": 88,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15318,7 +16243,7 @@
       "min": 28,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15329,7 +16254,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15340,7 +16265,7 @@
       "min": 28,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15351,7 +16276,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15362,7 +16287,7 @@
       "min": 43,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15373,7 +16298,7 @@
       "min": 28,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15384,7 +16309,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15395,7 +16320,7 @@
       "min": 34,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15406,7 +16331,7 @@
       "min": 46,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15417,7 +16342,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15428,7 +16353,7 @@
       "min": 22,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15439,7 +16364,7 @@
       "min": 22,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Tool use"
      },
@@ -15450,7 +16375,7 @@
       "min": 64,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Vision and multimodal"
      },
@@ -15461,7 +16386,7 @@
       "min": 22,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Vision and multimodal"
      },
@@ -15472,7 +16397,7 @@
       "min": 34,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Vision and multimodal"
      },
@@ -15483,7 +16408,7 @@
       "min": 43,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Vision and multimodal"
      },
@@ -15494,7 +16419,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Vision and multimodal"
      },
@@ -15505,7 +16430,7 @@
       "min": 43,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Vision and multimodal"
      }
@@ -15524,7 +16449,7 @@
       "min": 67,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Claude Agent SDK"
      },
@@ -15535,7 +16460,7 @@
       "min": 52,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Claude Agent SDK"
      },
@@ -15546,7 +16471,7 @@
       "min": 46,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Claude Agent SDK"
      },
@@ -15557,7 +16482,7 @@
       "min": 37,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Claude Agent SDK"
      },
@@ -15568,7 +16493,7 @@
       "min": 46,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Claude Agent SDK"
      },
@@ -15579,7 +16504,7 @@
       "min": 52,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Claude Agent SDK"
      },
@@ -15590,7 +16515,7 @@
       "min": 49,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Claude Agent SDK"
      },
@@ -15601,7 +16526,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Claude Agent SDK"
      },
@@ -15612,7 +16537,7 @@
       "min": 64,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Claude Agent SDK"
      },
@@ -15623,7 +16548,7 @@
       "min": 28,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Claude Agent SDK"
      },
@@ -15634,7 +16559,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15645,7 +16570,7 @@
       "min": 43,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15656,7 +16581,7 @@
       "min": 34,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15667,7 +16592,7 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15678,7 +16603,7 @@
       "min": 40,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15689,7 +16614,7 @@
       "min": 37,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15700,7 +16625,7 @@
       "min": 28,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15711,7 +16636,7 @@
       "min": 46,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15722,7 +16647,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15733,7 +16658,7 @@
       "min": 67,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15744,7 +16669,7 @@
       "min": 22,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15755,7 +16680,7 @@
       "min": 37,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15766,7 +16691,7 @@
       "min": 34,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15777,7 +16702,7 @@
       "min": 46,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15788,7 +16713,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15799,7 +16724,7 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15810,7 +16735,7 @@
       "min": 25,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15821,7 +16746,7 @@
       "min": 28,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15832,7 +16757,7 @@
       "min": 34,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15843,7 +16768,7 @@
       "min": 85,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      },
@@ -15854,7 +16779,7 @@
       "min": 31,
       "depth": "",
       "paths": [
-       "A"
+       "-"
       ],
       "group": "Managed agents"
      }
@@ -15873,7 +16798,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15884,7 +16809,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15895,7 +16820,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15906,7 +16831,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15917,7 +16842,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15928,7 +16853,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15939,7 +16864,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15950,7 +16875,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15961,7 +16886,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15972,7 +16897,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15983,7 +16908,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -15994,7 +16919,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -16005,7 +16930,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -16016,7 +16941,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -16027,7 +16952,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -16038,7 +16963,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -16049,7 +16974,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Cortex AI: agents, search, analyst and LLM functions"
      },
@@ -16060,7 +16985,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Machine learning with Snowpark"
      },
@@ -16071,7 +16996,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Machine learning with Snowpark"
      },
@@ -16082,7 +17007,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Machine learning with Snowpark"
      },
@@ -16093,7 +17018,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Machine learning with Snowpark"
      },
@@ -16104,7 +17029,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Machine learning with Snowpark"
      },
@@ -16115,7 +17040,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Machine learning with Snowpark"
      },
@@ -16126,7 +17051,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Machine learning with Snowpark"
      },
@@ -16137,7 +17062,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Machine learning with Snowpark"
      },
@@ -16148,7 +17073,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Machine learning with Snowpark"
      },
@@ -16159,7 +17084,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Machine learning with Snowpark"
      },
@@ -16170,7 +17095,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16181,7 +17106,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16192,7 +17117,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16203,7 +17128,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16214,7 +17139,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16225,7 +17150,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16236,7 +17161,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16247,7 +17172,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16258,7 +17183,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16269,7 +17194,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16280,7 +17205,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16291,7 +17216,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16302,7 +17227,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16313,7 +17238,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16324,7 +17249,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Apps: Streamlit and native apps"
      },
@@ -16335,7 +17260,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16346,7 +17271,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16357,7 +17282,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16368,7 +17293,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16379,7 +17304,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16390,7 +17315,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16401,7 +17326,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16412,7 +17337,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16423,7 +17348,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16434,7 +17359,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16445,7 +17370,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16456,7 +17381,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16467,7 +17392,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16478,7 +17403,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16489,7 +17414,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16500,7 +17425,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16511,7 +17436,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16522,7 +17447,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16533,7 +17458,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      },
@@ -16544,7 +17469,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Data engineering, Iceberg and governance"
      }
@@ -16568,7 +17493,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "The role and the engagement"
      },
@@ -16579,7 +17504,7 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "The role and the engagement"
      },
@@ -16590,7 +17515,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "The role and the engagement"
      },
@@ -16601,7 +17526,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Discovery and scoping"
      },
@@ -16612,7 +17537,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Discovery and scoping"
      },
@@ -16623,7 +17548,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Discovery and scoping"
      },
@@ -16634,7 +17559,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Discovery and scoping"
      },
@@ -16645,7 +17570,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Building in the customer's environment"
      },
@@ -16656,7 +17581,7 @@
       "min": 80,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Building in the customer's environment"
      },
@@ -16667,7 +17592,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Building in the customer's environment"
      },
@@ -16678,7 +17603,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Building in the customer's environment"
      },
@@ -16689,7 +17614,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Building in the customer's environment"
      },
@@ -16700,7 +17625,7 @@
       "min": 80,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Trust: evals, security and cost"
      },
@@ -16711,7 +17636,7 @@
       "min": 80,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Trust: evals, security and cost"
      },
@@ -16722,7 +17647,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Trust: evals, security and cost"
      },
@@ -16733,7 +17658,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Rollout, adoption and handover"
      },
@@ -16744,7 +17669,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Rollout, adoption and handover"
      },
@@ -16755,7 +17680,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Rollout, adoption and handover"
      },
@@ -16766,7 +17691,7 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Rollout, adoption and handover"
      },
@@ -16777,7 +17702,7 @@
       "min": 240,
       "depth": "",
       "paths": [
-       "A"
+       "F"
       ],
       "group": "Rollout, adoption and handover"
      }
@@ -16801,7 +17726,7 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Foundations: the stack, access and data"
      },
@@ -16812,7 +17737,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Foundations: the stack, access and data"
      },
@@ -16823,7 +17748,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Foundations: the stack, access and data"
      },
@@ -16834,7 +17759,7 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Foundations: the stack, access and data"
      },
@@ -16845,7 +17770,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "AI in SQL: Cortex AI Functions"
      },
@@ -16856,7 +17781,7 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "AI in SQL: Cortex AI Functions"
      },
@@ -16867,7 +17792,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "AI in SQL: Cortex AI Functions"
      },
@@ -16878,7 +17803,7 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "AI in SQL: Cortex AI Functions"
      },
@@ -16889,7 +17814,7 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "AI in SQL: Cortex AI Functions"
      },
@@ -16900,7 +17825,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "AI in SQL: Cortex AI Functions"
      },
@@ -16911,7 +17836,7 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "AI in SQL: Cortex AI Functions"
      },
@@ -16922,7 +17847,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Retrieval: Cortex Search and RAG"
      },
@@ -16933,7 +17858,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Retrieval: Cortex Search and RAG"
      },
@@ -16944,7 +17869,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Retrieval: Cortex Search and RAG"
      },
@@ -16955,7 +17880,7 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Retrieval: Cortex Search and RAG"
      },
@@ -16966,7 +17891,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Structured questions and agents"
      },
@@ -16977,7 +17902,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Structured questions and agents"
      },
@@ -16988,7 +17913,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Structured questions and agents"
      },
@@ -16999,7 +17924,7 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Agent products: CoWork, CoCo, apps and the gateway"
      },
@@ -17010,7 +17935,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Agent products: CoWork, CoCo, apps and the gateway"
      },
@@ -17021,7 +17946,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Agent products: CoWork, CoCo, apps and the gateway"
      },
@@ -17032,7 +17957,7 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Agent products: CoWork, CoCo, apps and the gateway"
      },
@@ -17043,7 +17968,7 @@
       "min": 55,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Agent products: CoWork, CoCo, apps and the gateway"
      },
@@ -17054,7 +17979,7 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Quality, ML and serving"
      },
@@ -17065,7 +17990,7 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Quality, ML and serving"
      },
@@ -17076,7 +18001,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Quality, ML and serving"
      },
@@ -17087,7 +18012,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Quality, ML and serving"
      },
@@ -17098,7 +18023,7 @@
       "min": 50,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Quality, ML and serving"
      },
@@ -17109,7 +18034,7 @@
       "min": 65,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Operating AI on Snowflake"
      },
@@ -17120,7 +18045,7 @@
       "min": 75,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Operating AI on Snowflake"
      },
@@ -17131,7 +18056,7 @@
       "min": 70,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Operating AI on Snowflake"
      },
@@ -17142,7 +18067,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Operating AI on Snowflake"
      },
@@ -17153,7 +18078,7 @@
       "min": 60,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Operating AI on Snowflake"
      },
@@ -17164,7 +18089,7 @@
       "min": 45,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Operating AI on Snowflake"
      },
@@ -17175,7 +18100,7 @@
       "min": 240,
       "depth": "",
       "paths": [
-       "A"
+       "H"
       ],
       "group": "Operating AI on Snowflake"
      }
