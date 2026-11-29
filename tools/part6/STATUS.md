@@ -81,8 +81,10 @@ H100 figures from nvidia.com and NVIDIA's Hopper in-depth blog; Triton API check
 diagrams.py now accepts <id>.2.mmd for a second diagram in a lesson.
 Also: tools/validate.py runs in build.py; tools/mathfix.py, order_needs.py, later_needs.py, estimate_minutes.py (audit fixes).
 
-# Learning tracks (29 Nov 2026, preview, off by default)
+# Learning tracks (29 Nov 2026, on by default since the user approved them; ?tracks=off hides them per browser)
 tools/tracks.py reads the route table in lesson 0.0 (A to H) and writes each lesson's "paths" in data/course.json and the track
 names into engine/course.js (/*TRACKS*/ markers). The engine's existing path code counts progress, hours and the next lesson on
 the chosen track and fades other lessons. Shown only with ?tracks=on (stored per browser; ?tracks=off hides). Track B keeps
 only the beginner lessons (ids l21-l24) inside its ranges. Rerun tools/tracks.py after changing the routes or adding lessons.
+Ten role tracks (routes A to J in lesson 0.0; I = data scientists and J = model researchers were added for this) plus
+"Whole course". Role names, outcomes, colours and icons live in ROLES in tools/tracks.py; card order in ORDER.
