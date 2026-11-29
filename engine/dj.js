@@ -78,6 +78,10 @@
       const via = []; ids.forEach(id => { const a = L[id] && L[id].art; if (a) $$('a[href^="#a"]', a).forEach(x => { const t = x.getAttribute("href").slice(1); if (L[t] && via.indexOf(t) < 0) via.push(t); }); });
       if (via.length) { const b2 = thumb(via, (cls ? cls + " " : "") + "via"); b2.classList.remove("via"); if (!b2.classList.contains("empty")) return b2; }
     }
+    // no picture anywhere: show the lesson's opening sections as a small outline instead of a bare number
+    const a0 = L[ids[0]] && L[ids[0]].art, skipH = /^(check|exercises?|sources|key terms|recap|what to keep|before you start)/i;
+    const hs = a0 ? $$(".stub-heads h2, .prose h2", a0).map(h => h.textContent.trim()).filter((t, k, all) => t && !skipH.test(t) && all.indexOf(t) === k).slice(0, 4) : [];
+    if (hs.length) { box.classList.add("outline"); box.innerHTML = "<ol>" + hs.map(t => "<li>" + esc(t.replace(/^Step \d+\s*·\s*/, "")) + "</li>").join("") + "</ol>"; return box; }
     box.classList.add("empty"); box.textContent = (L[ids[0]] && L[ids[0]].num) || "·";
     return box;
   }
@@ -178,8 +182,8 @@
     const B = bank(), byCh = {}; B.forEach(x => { byCh[x.ch] = (byCh[x.ch] || 0) + 1; });
     const topCh = chOrder.filter(c => byCh[c]).sort((a, b) => byCh[b] - byCh[a]).slice(0, 4);
     const tc = typeCounts(B).slice(0, 4), mx = tc.length ? tc[0][1] : 1;
-    side.appendChild(el("section", "dj-card", '<div style="display:flex;justify-content:space-between;align-items:baseline"><h3 class="dj-h">Interview prep</h3><small style="color:var(--muted)">' + Object.keys(byCh).length + (Object.keys(byCh).length === 1 ? ' phase' : ' phases') + '</small></div><div style="margin-top:10px"><span class="dj-big">' + B.length + "</span><span>questions with model answers</span></div>" +
-      '<div class="dj-lvlbar">' + tc.map((t, i) => '<span class="dj-dot ' + tcls(t[0]) + '"></span><span>' + esc(t[0]) + "</span><span>" + t[1] + '</span><u><i style="width:' + (100 * t[1] / mx) + '%;background:var(--accent)"></i></u>').join("") + "</div>" +
+    side.appendChild(el("section", "dj-card", '<div style="display:flex;justify-content:space-between;align-items:baseline"><h3 class="dj-h">Interview prep</h3><small style="color:var(--muted)">from ' + Object.keys(byCh).length + (Object.keys(byCh).length === 1 ? ' phase' : ' phases') + '</small></div><div style="margin-top:10px"><span class="dj-big">' + B.length + "</span><span>questions with model answers</span></div>" +
+      '<div class="dj-lvlbar">' + tc.map((t, i) => '<span class="dj-dot ' + tcls(t[0]) + '"></span><span>' + esc(t[0]) + "</span><span>" + t[1] + '</span><u><i style="width:' + (100 * t[1] / mx) + '%;background:var(--accent)"></i></u>').join("") + "</div>" + (function () { const all = typeCounts(B), rest = B.length - tc.reduce((n, t) => n + t[1], 0); return rest > 0 ? '<small style="display:block;margin-top:6px;color:var(--muted)">and ' + rest + " more across " + (all.length - tc.length) + " other kinds</small>" : ""; })() +
       '<div style="margin-top:12px">' + topCh.map(c => '<a class="dj-mini-row" href="#interview" data-djch="' + c + '"><span>' + esc(CH[c].title) + "</span><small>" + byCh[c] + " questions ›</small></a>").join("") + '</div><a class="dj-btn block" style="margin-top:10px" href="#interview">Practise all ' + B.length + "</a>"));
     grid.append(hc, side, rest);
     vh.appendChild(grid);
