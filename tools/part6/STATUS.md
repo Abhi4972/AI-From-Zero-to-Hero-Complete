@@ -69,3 +69,14 @@ a3215-a3219 into Phase 17 (17.22-17.26, after LLM A/B testing) and a3220 to the 
 ph-33 but is shown as Phase 32 (Part 10). The course now has 10 parts and 33 phases.
 If build_p6.py rebuilds phase 32 or 33, it puts the old chapter and numbers back: run tools/fold_ops.py, then (if index.html still shows
 the old numbers) tools/renumber.py, then tools/diagrams.py and tools/build.py. team_copy.py shifts phases by chapter id, so ph-33 shows as 31.
+
+# Seven lessons for topics the audit found missing (29 Nov 2026)
+Original lessons in aifs/new2/NN-*.md (copies in tools/part6/new2/), built once through temporary phase 34 with
+AIFS_UPD_SRC=/home/claude/aifs/new2 python3 build_p6.py 34, then moved by new2/place_new2.py (ids, crumbs, course.json,
+diagrams from new2/extras.py DIAGRAMS, interview questions from new2/extras.py QA), tools/renumber.py, place_new2.py --chips,
+tools/diagrams.py, tools/build.py. Lessons: a0222 explaining predictions (2.25), a0223 and a0224 recommender systems (2.26, 2.27),
+a0314 graph neural networks (3.22), a0913 classical search and planning (9.1), a1523 hands-on interpretability (15.10),
+a1730 GPU kernels and Triton (17.8). Code runs at build (numpy, scikit-learn, PyTorch CPU); Triton kernels are pyshow.
+H100 figures from nvidia.com and NVIDIA's Hopper in-depth blog; Triton API checked against triton-lang.org tutorials.
+diagrams.py now accepts <id>.2.mmd for a second diagram in a lesson.
+Also: tools/validate.py runs in build.py; tools/mathfix.py, order_needs.py, later_needs.py, estimate_minutes.py (audit fixes).

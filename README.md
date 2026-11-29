@@ -1,6 +1,6 @@
 # AI from Zero to Hero (Complete edition)
 
-A free, hands-on course from a dev environment and a little linear algebra to agents that plan, use tools and work in teams, then 79 guided projects, 60 interview case files and a library of 427 more projects and recipes, a forward deployed engineering intensive and an AI on Snowflake phase, with MLOps and LLMOps built into the machine learning and serving phases: **1,598 lessons in 33 phases**, with runnable Python, maths, interactive figures, quick checks, interview questions and a review queue, all in the browser.
+A free, hands-on course from a dev environment and a little linear algebra to agents that plan, use tools and work in teams, then 79 guided projects, 60 interview case files and a library of 427 more projects and recipes, a forward deployed engineering intensive and an AI on Snowflake phase, with MLOps and LLMOps built into the machine learning and serving phases: **1,605 lessons in 33 phases**, with runnable Python, maths, interactive figures, quick checks, interview questions and a review queue, all in the browser.
 
 **Open the course:** https://abhi4972.github.io/AI-From-Zero-to-Hero-Complete/
 
