@@ -109,7 +109,7 @@ s = s.replace('<span class="cmap-pname">Projects and Case Files</span>', '<span 
 s = re.sub(r"[\d,]+ lessons in 3[1234] phases: (\d+) lessons in phases 0 to 19, 79 guided projects, 61 interview case-file lessons, 199 cheat sheets",
            lambda m: f"{n_total:,} lessons in {n_ph} phases: {m.group(1)} lessons in phases 0 to 19, 79 guided projects, 199 cheat sheets", s)
 for a, b in [(" Build projects from Phase 20 as you go, and work the case files of Phase 21 before interviews.", " Build projects from Phase 20 as you go."),
-             (", the case files of Phase 21 about 22", ""),
+             (", the case files of Phase 21 about 22 hours", ""), (", the case files of Phase 21 about 22", ""),
              ("to jump to any lesson, section heading or interview question by name", "to jump to any lesson or section heading by name"),
              (", and interview questions with model answers", ""), (" and interview questions with model answers", ""),
              ("then hands-on projects, interview case files, a project library, forward deployed engineering, and AI on Snowflake", "then hands-on projects, a project library, forward deployed engineering, and AI on Snowflake"),
